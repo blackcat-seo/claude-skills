@@ -1,0 +1,13 @@
+{
+  "name": "seo-brief",
+  "description": "Write and validate SEO action briefs in the open seo-md format: one fix per file, evidence, exact values, CMS steps, acceptance checks, rollback.",
+  "version": "0.1.0",
+  "author": {
+    "name": "BlackCat SEO",
+    "url": "https://blackcatseo.ca/"
+  },
+  "homepage": "https://github.com/prediict/seo-md-spec",
+  "repository": "https://github.com/blackcat-seo/claude-skills",
+  "license": "MIT",
+  "keywords": ["seo", "brief", "seo-md", "agents", "wordpress", "shopify"]
+}
