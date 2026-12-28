@@ -1,0 +1,13 @@
+{
+  "name": "leak-audit",
+  "description": "Audit a site or page against the 2024 Google Content Warehouse leak: 25 checks, 71 verified attributes, doc line and fix for each, myths debunked.",
+  "version": "0.1.0",
+  "author": {
+    "name": "BlackCat SEO",
+    "url": "https://blackcatseo.ca/"
+  },
+  "homepage": "https://github.com/blackcat-seo/leak-atlas",
+  "repository": "https://github.com/blackcat-seo/claude-skills",
+  "license": "MIT",
+  "keywords": ["seo", "google-leak", "content-warehouse", "audit", "navboost", "e-e-a-t"]
+}
