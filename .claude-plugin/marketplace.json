@@ -1,0 +1,31 @@
+{
+  "name": "blackcat-seo",
+  "owner": {
+    "name": "BlackCat SEO",
+    "url": "https://blackcatseo.ca/"
+  },
+  "metadata": {
+    "description": "SEO skills for Claude Code from BlackCat SEO: humanize AI text without losing SEO, audit sites against the Google leak, write executable SEO briefs.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "seo-humanizer",
+      "source": "./plugins/seo-humanizer",
+      "description": "Find and remove AI-writing tells in French or English text without breaking SEO: calibrated score, line-by-line issues, before/after SEO guard.",
+      "category": "content"
+    },
+    {
+      "name": "leak-audit",
+      "source": "./plugins/leak-audit",
+      "description": "Audit a site or page against the 2024 Google Content Warehouse leak: 25 checks, 71 verified attributes, doc line and fix for each, myths debunked.",
+      "category": "seo"
+    },
+    {
+      "name": "seo-brief",
+      "source": "./plugins/seo-brief",
+      "description": "Write and validate SEO action briefs in the open seo-md format: one fix per file, evidence, exact values, CMS steps, acceptance checks, rollback.",
+      "category": "seo"
+    }
+  ]
+}
