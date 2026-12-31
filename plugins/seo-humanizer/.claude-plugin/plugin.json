@@ -1,0 +1,13 @@
+{
+  "name": "seo-humanizer",
+  "description": "Find and remove AI-writing tells in French or English text without breaking SEO: calibrated score, line-by-line issues, before/after SEO guard.",
+  "version": "0.1.0",
+  "author": {
+    "name": "BlackCat SEO",
+    "url": "https://blackcatseo.ca/"
+  },
+  "homepage": "https://github.com/blackcat-seo/seo-humanizer",
+  "repository": "https://github.com/blackcat-seo/seo-humanizer",
+  "license": "MIT",
+  "keywords": ["seo", "content", "ai-detection", "humanizer", "french", "copywriting"]
+}
